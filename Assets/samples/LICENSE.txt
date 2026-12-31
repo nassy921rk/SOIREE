@@ -1,0 +1,6 @@
+The recordings in this folder are cut and processed from these libraries,
+all released under CC0 1.0 Universal (public domain dedication):
+
+- Virtuosity Drums    https://github.com/sfzinstruments/virtuosity_drums
+- Swirly Drums        https://github.com/sfzinstruments/karoryfer.swirly-drums
+- VCSL (Versilian Community Sample Library)  https://github.com/sgossner/VCSL
